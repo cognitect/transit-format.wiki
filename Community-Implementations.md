@@ -1,15 +1,13 @@
 ### Community Implementations
 
-The following library implementations were provided by the community.
-
-_Note: Cognitect has not verified or endorsed the compliance or quality of these implementations._
+The following library and platform implementations were provided by the community. Cognitect has not verified or endorsed the compliance or quality of these implementations.
 
 * C# - [transit-csharp](https://github.com/NForza/transit-csharp)
 * Dart - [transit-dart](https://github.com/cleandart/transit-dart)
 * Erlang - [transit-erlang](https://github.com/isaiah/transit-erlang)
 * OCaml - [transit-ocaml](https://github.com/jlouis/transit-ocaml)
 
-Ruby is supported by the Cognitect implementation transit-ruby. transit-ruby has been tested by the community on the following Ruby implementations but Cognitect does not test or verify these:
+Ruby is supported by the Cognitect implementation transit-ruby. transit-ruby has been tested by the community on the following Ruby platforms but Cognitect does not test or verify these:
 
 * Rubinius 2.2.10 [http://rubini.us/](http://rubini.us/)
 
