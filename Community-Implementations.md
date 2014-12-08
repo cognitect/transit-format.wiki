@@ -20,4 +20,6 @@ Cognitect publishes the following verified libraries:
 * Java - [transit-java](http://github.com/cognitect/transit-java)
 * JavaScript - [transit-js](http://github.com/cognitect/transit-js)
 * Python - [transit-python](http://github.com/cognitect/transit-python)
-* Ruby - [transit-ruby](http://github.com/cognitect/transit-ruby) - MRI and JRuby
+* Ruby - [transit-ruby](http://github.com/cognitect/transit-ruby)
+  - MRI
+  - JRuby
