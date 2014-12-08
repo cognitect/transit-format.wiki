@@ -13,7 +13,7 @@ Ruby is supported by the Cognitect implementation transit-ruby. transit-ruby has
 
 ### Verified Libraries 
 
-Cognitect publishes the following verified libraries:
+For reference, Cognitect publishes the following verified libraries:
 
 * Clojure - [transit-clj](http://github.com/cognitect/transit-clj)
 * ClojureScript - [transit-cljs](http://github.com/cognitect/transit-cljs)
