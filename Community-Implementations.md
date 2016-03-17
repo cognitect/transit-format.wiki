@@ -5,9 +5,10 @@ The following library and platform implementations were provided by the communit
 * C# - [transit-csharp](https://github.com/NForza/transit-csharp)
 * Dart - [transit-dart](https://github.com/cleandart/transit-dart)
 * Erlang - [transit-erlang](https://github.com/isaiah/transit-erlang)
+* Go - [transit-go](https://github.com/russolsen/transit)
 * OCaml - [transit-ocaml](https://github.com/jlouis/transit-ocaml)
 * PHP - [transit-php](https://github.com/honzabrecka/transit-php)
-* Go - [transit-go](https://github.com/russolsen/transit)
+
 
 Ruby is supported by the Cognitect implementation transit-ruby. transit-ruby has been tested by the community on the following Ruby platforms but Cognitect does not test or verify these:
 
