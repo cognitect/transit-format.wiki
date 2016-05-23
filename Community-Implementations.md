@@ -6,6 +6,7 @@ The following library and platform implementations were provided by the communit
 * Dart - [transit-dart](https://github.com/cleandart/transit-dart)
 * Erlang - [transit-erlang](https://github.com/isaiah/transit-erlang)
 * Go - [transit(go)](https://github.com/russolsen/transit)
+* Julia - [Transit.jl](https://github.com/russolsen/Transit.jl)
 * OCaml - [transit-ocaml](https://github.com/jlouis/transit-ocaml)
 * PHP - [transit-php](https://github.com/honzabrecka/transit-php)
 
