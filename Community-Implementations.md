@@ -9,7 +9,7 @@ The following library and platform implementations were provided by the communit
 * Julia - [Transit.jl](https://github.com/russolsen/Transit.jl)
 * OCaml - [transit-ocaml](https://github.com/jlouis/transit-ocaml)
 * PHP - [transit-php](https://github.com/honzabrecka/transit-php)
-
+* Common Lisp - [cl-transit](https://github.com/jsulmont/cl-transit)
 
 Ruby is supported by the Cognitect implementation transit-ruby. transit-ruby has been tested by the community on the following Ruby platforms but Cognitect does not test or verify these:
 
